@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hotzy - Premium, 100% natural, plant-based hot sauces from Sri Lanka. Experience an interactive 3D woozy bottle, place online orders, and explore fiery flavors like Snake Bite.">
+    <title>Hotzy — Pure Taste, Pure Promise</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Three.js and GSAP for premium 3D animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+    <!-- Glowing Background blobs for UIUX Pro Max aesthetic -->
+    <div class="glow-blob glow-1"></div>
+    <div class="glow-blob glow-2"></div>
+    <div class="glow-blob glow-3"></div>
+
+    <!-- Shimmering Flame Preloader -->
+    <div id="preloader">
+
+    <div class="loader-container">
+
+        <img 
+            src="Images/logo.png"
+            alt="Hotzy Bottle"
+            class="loader-logo"
+        />
+
+        <div class="loader-text text-gradient-orange">
+            HOTZY
+        </div>
+
+        <div class="loader-progress-bar">
+            <div class="loader-progress"></div>
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- Floating Navigation Bar -->
+    <header>
+        <a href="#hero" class="logo-area">
+            <svg class="flame-icon" viewBox="0 0 100 100">
+                <path d="M50,95 C75,95 90,80 90,55 C90,30 65,10 50,5 C35,10 10,30 10,55 C10,80 25,95 50,95 Z"></path>
+            </svg>
+            <span class="logo-text">HOTZY</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Experience</a></li>
+                <li><a href="#products">Fiery Flavors</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <div class="cart-trigger" title="Open shopping cart">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+                <div class="cart-count" style="display: none;">0</div>
+            </div>
+            <a href="#products" class="btn-order-header">ORDER NOW</a>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+        
+        <!-- Hero Section featuring Interactive 3D Bottle Configurator -->
+<!-- HERO SECTION -->
+<section id="hero" class="hero">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+            <div class="award-badge">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                </svg>
+                <span>Best National Brand 2024</span>
+            </div>
+
+            <h1 class="hero-title">
+                Pure taste.<br>
+                <span class="text-gradient-red">Pure Promise.</span>
+            </h1>
+
+            <h2 class="hero-tagline">
+                Serrated Heat. Direct Strike.
+            </h2>
+
+            <p class="hero-desc">
+                Crafted from fresh red Habaneros and bird's eye chilies, 
+                Snake Bite hits instantly with sharp clean heat rounded 
+                with local Sri Lankan garlic and natural vinegar.
+            </p>
+
+            <div class="hero-ctas">
+                <a href="#products" class="btn-primary">
+                    SPICE IT UP
+                </a>
+
+                <a href="#products" class="btn-secondary">
+                    Explore Flavors
+                </a>
+            </div>
+        </div>
+
+        <!-- UPDATED HERO BOTTLE -->
+        <div class="hero-3d-viewport">
+
+            <div class="hero-bottle-container">
+                <img 
+                    src="Images/bottle.png"
+                    alt="Hotzy Snake Bite Bottle"
+                    class="hero-bottle-img"
+                />
+            </div>
+
+            <div class="bottle-shadow-glow"></div>
+
+            <div class="floating-glass-card card-spec">
+                <div class="circle-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                </div>
+
+                <div>
+                    <h4>Bottle Size</h4>
+                    <p>285g</p>
+                </div>
+            </div>
+
+            <div class="floating-glass-card card-scoville">
+                <h4>Spiciness scale</h4>
+                <p class="scoville-number">85,000 SHU</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="#products" class="scroll-indicator">
+        <span>SCROLL DOWN</span>
+
+        <div class="mouse-wheel">
+            <div class="mouse-dot"></div>
+        </div>
+    </a>
+</section>
+
+        <!-- Product Grid Catalog -->
+        <section id="products" class="products-section">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-subtitle">Fiery Catalog</span>
+                    <h2 class="section-title">CHOOSE YOUR INTENSITY</h2>
+                </div>
+
+                <div class="product-grid">
+                    
+                    <!-- Card 1: Snake Bite -->
+                   <div class="product-card active-3d" data-flavor="snake" style="--card-theme-color: var(--clr-crimson); --card-theme-glow: rgba(225, 29, 72, 0.15);">
+    
+    <div class="product-card-badge">Bestseller</div>
+
+    <div class="product-visual">
+
+        <div class="product-blob-bg"></div>
+
+        <img 
+            src="Images/bottle.png" 
+            alt="Snake Bite Bottle"
+            class="product-bottle-img"
+        />
+
+    </div>
+
+    <h3>Snake Bite</h3>
+
+    <div class="product-heat-meter">
+        <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+        <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+        <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+        <svg class="chili-icon" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+        <svg class="chili-icon" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+    </div>
+
+    <p class="product-ingredients">
+        Red Habanero • Bird's Eye • Sea Salt
+    </p>
+
+    <p class="product-desc">
+        Bright and explosive! A rapid heat strike that pairs perfectly 
+        with meats, tacos, and savory breakfast bowls.
+    </p>
+
+    <div class="product-price-row">
+
+        <span class="price-tag">Rs. 2,700</span>
+
+        <div class="product-actions">
+
+            <button class="btn-card-icon btn-card-3d" title="View in 3D viewport">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+            </button>
+
+            <button class="btn-add-cart">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 5v14M5 12h14"/>
+                </svg>
+
+                ADD TO CART
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+                    <!-- Card 2: Scorpion Sting -->
+                    <div class="product-card" data-flavor="scorpion" style="--card-theme-color: var(--clr-orange); --card-theme-glow: rgba(234, 88, 12, 0.15);">
+                        <div class="product-card-badge">Award Winner</div>
+                        <div class="product-visual">
+                            <div class="product-blob-bg"></div>
+
+        <img 
+            src="Images/scorpion.png" 
+            alt="Snake Bite Bottle"
+            class="product-bottle-img"
+        />
+                        </div>
+                        <h3>Scorpion Sting</h3>
+                        <div class="product-heat-meter">
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                        </div>
+                        <p class="product-ingredients">Trinidad Moruga Scorpion • Bell Pepper</p>
+                        <p class="product-desc">
+                            Slow-building tropical fire! Peaks with fruity sweetness, leaving a deep volcanic burn. Highly addictive.
+                        </p>
+                        <div class="product-price-row">
+                            <span class="price-tag">Rs. 2,700</span>
+                            <div class="product-actions">
+                                <button class="btn-card-icon btn-card-3d" title="View in 3D viewport">
+                                    <svg viewBox="0 0 24 24">
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <polyline points="9 21 3 21 3 15"></polyline>
+                                        <line x1="21" y1="3" x2="14" y2="10"></line>
+                                        <line x1="3" y1="21" x2="10" y2="14"></line>
+                                    </svg>
+                                </button>
+                                <button class="btn-add-cart">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M12 5v14M5 12h14"/>
+                                    </svg>
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Dragon's Fury -->
+                    <div class="product-card" data-flavor="dragon" style="--card-theme-color: var(--clr-gold); --card-theme-glow: rgba(234, 179, 8, 0.15);">
+                        <div class="product-card-badge">Insane Level</div>
+                        <div class="product-visual">
+                            <div class="product-blob-bg"></div>
+
+        <img 
+            src="Images/dragon.png" 
+            alt="Snake Bite Bottle"
+            class="product-bottle-img"
+        />
+                        </div>
+                        <h3>Dragon's Fury</h3>
+                        <div class="product-heat-meter">
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                            <svg class="chili-icon hot" style="fill: #ef4444;" viewBox="0 0 24 24"><path d="M12 2c0 0-4 4-4 8s4 8 4 8s4-4 4-8s-4-8-4-8z"/></svg>
+                        </div>
+                        <p class="product-ingredients">Ghost Pepper • Sri Lankan Kochchi • Mango</p>
+                        <p class="product-desc">
+                            Ferocious heat! Absolute power from ghost peppers and sweet local mango pulp. Designed for seasoned fire eaters only.
+                        </p>
+                        <div class="product-price-row">
+                            <span class="price-tag">Rs. 2,700</span>
+                            <div class="product-actions">
+                                <button class="btn-card-icon btn-card-3d" title="View in 3D viewport">
+                                    <svg viewBox="0 0 24 24">
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <polyline points="9 21 3 21 3 15"></polyline>
+                                        <line x1="21" y1="3" x2="14" y2="10"></line>
+                                        <line x1="3" y1="21" x2="10" y2="14"></line>
+                                    </svg>
+                                </button>
+                                <button class="btn-add-cart">
+                                    <svg viewBox="0 0 24 24">
+                                        <path d="M12 5v14M5 12h14"/>
+                                    </svg>
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Reusable Glass Bottle Pledge -->
+                <div class="eco-pledge-card">
+                    <div class="eco-pledge-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+                        </svg>
+                    </div>
+                    <div class="eco-pledge-info">
+                        <h3>100% REUSABLE GLASS PLEDGE</h3>
+                        <p>
+                            At Hotzy, we craft sauces with respect for your taste and the planet. That's why we completely avoid single-use plastics. Every drop of our hot sauce is packed in thick glass woozy bottles, which can be sterilized, returned, and reused indefinitely. Join our sustainability movement and save the ecosystem—one fiery bottle at a time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <span class="section-subtitle">Verified Reviews</span>
+                    <h2 class="section-title">THE FLAVOR CHRONICLES</h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    
+                    <div class="testimonial-card">
+                        <span class="quote-icon">“</span>
+                        <div class="rating-stars">
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <p class="testimonial-text">
+                            "The Snake Bite is a culinary masterpiece! Most hot sauces just deliver raw heat and ruin the meal. Hotzy focuses on natural ingredients. The birds eye and habanero hit with explosive brightness, but the garlic and sea salt round it out perfectly. A table staple!"
+                        </p>
+                        <div class="reviewer-profile">
+                            <div class="reviewer-avatar">AM</div>
+                            <div class="reviewer-info">
+                                <h4>Amali Mendis</h4>
+                                <p>Verified Food Critic</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <span class="quote-icon">“</span>
+                        <div class="rating-stars">
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <p class="testimonial-text">
+                            "Scorpion Sting is something else. It has this slow creep of volcanic heat that takes a full minute to peak. But the tropical fruitiness and bell pepper background keep you dipping. Outstanding on barbecued pork and grilled seafood!"
+                        </p>
+                        <div class="reviewer-profile">
+                            <div class="reviewer-avatar">CP</div>
+                            <div class="reviewer-info">
+                                <h4>Chef Pradeep</h4>
+                                <p>Head Chef, Serene Diners</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <span class="quote-icon">“</span>
+                        <div class="rating-stars">
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <p class="testimonial-text">
+                            "I bought the Battle Trio pack for my family. Dragon's Fury is insanely hot but exceptionally flavorful with the sweet mango backdrop! Also love the eco pledge—reusable glass bottles are exactly what our industry needs."
+                        </p>
+                        <div class="reviewer-profile">
+                            <div class="reviewer-avatar">KW</div>
+                            <div class="reviewer-info">
+                                <h4>Kasun Wijekoon</h4>
+                                <p>Verified Buyer</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container contact-grid">
+                
+                <div class="contact-info">
+                    <span class="section-subtitle" style="display: block; margin-bottom: 0.5rem;">Get in Touch</span>
+                    <h2>LET'S TALK FLAVOR</h2>
+                    <p>
+                        Have questions about our sourcing, bulk distribution, or have a spicy recipe idea you want to share? We are always fired up to connect with fellow food enthusiasts!
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-card">
+                            <div class="circle-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Call Our HQ</h4>
+                                <p>074 220 0200</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="circle-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>E-mail Address</h4>
+                                <p>hello@hotzyfoods.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="circle-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Headquarters</h4>
+                                <p>Polonnaruwa, Sri Lanka</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spicy Contact Form -->
+                <div class="contact-form-container">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="custNameForm">Full Name</label>
+                            <input type="text" id="custNameForm" class="form-control" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="custEmailForm">Email Address</label>
+                            <input type="email" id="custEmailForm" class="form-control" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <!-- Interactive Spiciness Slider -->
+                        <div class="form-group spice-slider-group">
+                            <div class="spice-slider-label-row">
+                                <span class="spice-slider-title">Message Spiciness Level</span>
+                                <span class="spice-badge">Mild: Just asking hello! 😊</span>
+                            </div>
+                            <input type="range" id="spiceRange" class="spice-range-input" min="1" max="5" value="1">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="custMessage">Your Message</label>
+                            <textarea id="custMessage" class="form-control" placeholder="Tell us what's burning..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            SEND FIRE MESSAGE
+                            <svg viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.5;">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Side-out Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="cart-close" title="Close cart">
+                <svg viewBox="0 0 24 24">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Scrollable items viewport -->
+        <div class="cart-items">
+            <!-- Populated dynamically via JS -->
+            <div class="empty-cart-view">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+                <p>Your cart is empty.<br>Go spice it up!</p>
+            </div>
+        </div>
+
+        <!-- Checkout Billing & Shipping Form inside cart drawer -->
+        <form class="checkout-form" id="checkoutForm">
+            <div class="form-group" style="margin-bottom: 1rem;">
+                <label for="custName" style="font-size: 0.75rem; margin-bottom: 0.3rem;">Full Name</label>
+                <input type="text" id="custName" class="form-control" style="padding: 0.75rem 1rem;" placeholder="e.g. John Doe" required>
+            </div>
+            <div class="form-group" style="margin-bottom: 1rem;">
+                <label for="custPhone" style="font-size: 0.75rem; margin-bottom: 0.3rem;">Contact Phone</label>
+                <input type="tel" id="custPhone" class="form-control" style="padding: 0.75rem 1rem;" placeholder="e.g. 074 220 0200" required>
+            </div>
+            <div class="form-group" style="margin-bottom: 1.5rem;">
+                <label for="custAddress" style="font-size: 0.75rem; margin-bottom: 0.3rem;">Delivery Address</label>
+                <textarea id="custAddress" class="form-control" style="padding: 0.75rem 1rem; min-height: 80px;" placeholder="Full shipping address" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit" style="border-radius: 12px; padding: 0.9rem;">PLACE ORDER</button>
+        </form>
+
+        <!-- Dynamic Success Invoice Receipt -->
+        <div class="invoice-container" id="invoiceReceipt"></div>
+
+        <!-- Pricing Totals Summary Frame -->
+        <div class="cart-footer">
+            <div class="cart-summary-group">
+                <div class="cart-summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Simulated Shipping</span>
+                    <span>$4.50</span>
+                </div>
+                <div class="cart-summary-row total">
+                    <span>GRAND TOTAL</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+            </div>
+            <button class="btn-checkout btn-submit" disabled style="width: 100%; border-radius: 12px;">PROCEED TO CHECKOUT</button>
+        </div>
+    </div>
+
+    <!-- Background dark blur overlay when drawers are open -->
+    <div class="body-overlay" id="bodyOverlay"></div>
+
+    <!-- Premium Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+            
+            <div class="footer-brand">
+                <a href="#hero" class="logo-area" style="margin-bottom: 0.5rem;">
+                    <svg class="flame-icon" viewBox="0 0 100 100">
+                        <path d="M50,95 C75,95 90,80 90,55 C90,30 65,10 50,5 C35,10 10,30 10,55 C10,80 25,95 50,95 Z"></path>
+                    </svg>
+                    <span class="logo-text">HOTZY</span>
+                </a>
+                <p>
+                    Artisanal, 100% natural, plant-based hot sauces crafted with rich Sri Lankan heritage and authentic local ingredients.
+                </p>
+                <div class="footer-socials">
+                    <div class="social-btn" title="Facebook">
+                        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </div>
+                    <div class="social-btn" title="Instagram">
+                        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </div>
+                    <div class="social-btn" title="YouTube">
+                        <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>SOCIETY PLEDGE</h4>
+                <ul>
+                    <li><a href="#products">Natural Sourcing</a></li>
+                    <li><a href="#products">Reusable Glass System</a></li>
+                    <li><a href="#products">Our Farms</a></li>
+                    <li><a href="#testimonials">Awards 2024</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>PRODUCT RANGE</h4>
+                <ul>
+                    <li><a href="#products">Snake Bite Sauce</a></li>
+                    <li><a href="#products">Scorpion Sting Sauce</a></li>
+                    <li><a href="#products">Dragon's Fury Sauce</a></li>
+                    <li><a href="#products">Gourmet Trio Bundle</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>RESTAURANT ASSOC.</h4>
+                <ul>
+                    <li><a href="#testimonials">Ceylon Lagos Kurunegala</a></li>
+                    <li><a href="#testimonials">Chef Partners</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                    <li><a href="#contact">Wholesale Deals</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Zest Lanka International (Pvt) Ltd. All Rights Reserved. Designed by Antigravity.</p>
+            <div class="footer-bottom-links">
+                <a href="#hero">Privacy Policy</a>
+                <a href="#hero">Terms of Service</a>
+                <a href="#hero">Reusable Glass Policies</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Core App Engine -->
+    <script src="app.js"></script>
+</body>
+</html>
